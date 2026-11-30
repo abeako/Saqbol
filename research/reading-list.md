@@ -48,3 +48,10 @@
 - Предупреждения Нацбанка о телефонном мошенничестве: [сентябрь 2025](https://nationalbank.kz/file/download/112201), [май 2026](https://nationalbank.kz/file/download/127703), [пожилые, июль 2025](https://nationalbank.kz/file/download/111248)
 - Рост звонков от «лжебанков» в 2025 году (Первое кредитное бюро), Павлодарская обл. среди лидеров — [Azattyq Rýhy](https://rus.azattyq-ruhy.kz/news/93203-vdvoe-vyroslo-chislo-bankovskikh-telefonnykh-moshennichestv-v-kazakhstane)
 - АРРФР о схемах против пенсионеров — [Zakon.kz](https://www.zakon.kz/obshestvo/6484583-zvonki-ot-banka-i-politsii-pochemu-moshenniki-vybirayut-pozhilykh-lyudey.html)
+
+### Видеосюжеты СМИ (разобраны → `cases/` C01–C08, выводы в `SYNTHESIS.md`)
+
+- Первый канал «Евразия»: «Миллиарды в руках мошенников: как обычные люди становятся жертвами и соучастниками» — [YouTube](https://youtu.be/g0OGc7RN9nE) → C04, C05, C06
+- Khabar NEWS: «Мошенники придумали новый способ обмана» — [YouTube](https://youtu.be/V6bo6FUcqq0) → C07
+- KURSIV MEDIA: «Моя мать отдала им всё!..» Эпизод I — [YouTube](https://youtu.be/thtYJ2dgsV0) → C01
+- SREDA: «Потеряли деньги и жильё / Кто сливает наши данные мошенникам» — [YouTube](https://youtu.be/UO3HOX2h4Jc) → C02, C03, C08
