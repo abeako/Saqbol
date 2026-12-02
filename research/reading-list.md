@@ -43,6 +43,21 @@
 |---|--------|---------------|--------|
 | 11 | ViKing: AI-powered vishing system — [arXiv 2409.13793](https://www.arxiv.org/pdf/2409.13793) | ИИ, который звонит как мошенник | не прочитано |
 
+## 🛡️ Guard: детекция мошенничества во время звонка (добавлено 01.12, ADR 0004)
+
+| # | Статья | Зачем она нам | Статус |
+|---|--------|---------------|--------|
+| G1 | "It Warned Me Just at the Right Moment": LLM-based Real-time Detection of Phone Scams (2025) — [arXiv 2502.03964](https://arxiv.org/abs/2502.03964) | Ближайший аналог Guard: LLM в реальном времени + предупреждение пользователю | не прочитано |
+| G2 | Combating Phone Scams with LLM-based Detection: Where Do We Stand? (2024) — [arXiv 2409.11643](https://arxiv.org/abs/2409.11643) | Ловушки: предвзятые датасеты, ложные тревоги, обход детектора | не прочитано |
+| G3 | TeleAntiFraud-28k: Audio-Text Dataset for Telecom Fraud Detection (2025) — [arXiv 2503.24115](https://arxiv.org/abs/2503.24115) | Как собирают аудио+текст данные о мошеннических звонках | не прочитано |
+| G4 | AI-in-the-Loop: Privacy Preserving Real-Time Scam Detection (PoPETs 2026) — [arXiv 2509.05362](https://arxiv.org/abs/2509.05362) | Приватность при детекции в реальном времени | не прочитано |
+
+Если времени мало — только G1 и G2.
+
+### Существующие решения (не статьи)
+- Google Scam Detection для звонков (on-device, Pixel → Samsung) — [блог Google, фев 2026](https://blog.google/security/staying-one-step-ahead-strengthening-androids-lead-in-scam-protection/)
+- Антифрод операторов KZ: более 77 млн звонков заблокировано до абонентов (МЦРИАП) — [digitalbusiness.kz, янв 2026](https://digitalbusiness.kz/2026-01-26/kazahstantsam-rasskazali-kak-perehvativayut-zvonki-ot-moshennikov/)
+
 ## Данные по Казахстану (не статьи)
 
 - Предупреждения Нацбанка о телефонном мошенничестве: [сентябрь 2025](https://nationalbank.kz/file/download/112201), [май 2026](https://nationalbank.kz/file/download/127703), [пожилые, июль 2025](https://nationalbank.kz/file/download/111248)
