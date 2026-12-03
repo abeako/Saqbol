@@ -51,6 +51,11 @@
 | G2 | Combating Phone Scams with LLM-based Detection: Where Do We Stand? (2024) — [arXiv 2409.11643](https://arxiv.org/abs/2409.11643) | Ловушки: предвзятые датасеты, ложные тревоги, обход детектора | ✅ разобрано 03.12 → `papers/05-shen-2024/` (уровень C, слабый) |
 | G3 | TeleAntiFraud-28k: Audio-Text Dataset for Telecom Fraud Detection (2025) — [arXiv 2503.24115](https://arxiv.org/abs/2503.24115) | Как собирают аудио+текст данные о мошеннических звонках | не прочитано |
 | G4 | AI-in-the-Loop: Privacy Preserving Real-Time Scam Detection (PoPETs 2026) — [arXiv 2509.05362](https://arxiv.org/abs/2509.05362) | Приватность при детекции в реальном времени | не прочитано |
+| G5 | Cho & Seo, Towards Reliable and Practical Phishing Detection (NAACL 2025 Industry) | Реальные записи звонков → ASR → классификатор; ранняя детекция | ✅ разобрано 03.12 → `papers/06-cho-2025/` (C) |
+| G6 | MASK: privacy-preserving phone scam detection (ACM MM '25) | Обезличивание перед LLM; слабость локальных 4B-моделей | ✅ разобрано 03.12 → `papers/07-wang-2025/` (C) |
+| G7 | Akesson, Gathergood & Quispe-Torreblanca 2023 — предупреждения при платеже (RCT, рабочий документ) | Какое предупреждение работает: действие, а не текст | ✅ разобрано 03.12 → `papers/08-akesson-2023/` (B, без рецензии) |
+| G8 | Wang, Tan, Munson 2026 — пожилые и домашние устройства (IMWUT) | Принятие «слушающего» устройства, контроль семьи | ✅ разобрано 03.12 → `papers/09-wang-2026/` (C) |
+| G9 | Hear Us, then Protect Us (CHI 2025, DOI 10.1145/3706598.3714423) | Пожилые о защите от дипфейк-мошенничества, 10 участников | не прочитано (открытый доступ) |
 
 Если времени мало — только G1 и G2.
 
