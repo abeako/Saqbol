@@ -71,7 +71,7 @@
 - KURSIV MEDIA: «Моя мать отдала им всё!..» Эпизод I — [YouTube](https://youtu.be/thtYJ2dgsV0) → C01
 - SREDA: «Потеряли деньги и жильё / Кто сливает наши данные мошенникам» — [YouTube](https://youtu.be/UO3HOX2h4Jc) → C02, C03, C08
 
-### Видео из других стран (разобраны 02.12 → `cases/` C09–C15)
+### Видео из других стран (02–03.12 → `cases/` C09–C21)
 
 Исследование глобальное (проект идёт на международные конкурсы): случаи из любых стран идут в `cases/`, страна указана в шапке. В утверждения «про Казахстан» (топ-5 схем KZ, цифры KZ) идут только случаи из KZ.
 
@@ -81,13 +81,23 @@
 - «Police officer scams an IRS scammer with return phone call» — [YouTube](https://youtu.be/n6Rwc8lNn0k) → C13 (запись разговора: как мошенник отвечает на встречные вопросы).
 - Адвокат по банкротству (Россия), «Мошенники больше НЕ ЗВОНЯТ! Новая схема развода через СМС» — [YouTube](https://youtu.be/TDTrFWOyntg) → C15. Схемы из видео (пересказ, без отдельных случаев): SMS «от госуслуг/банка/маркетплейса» с кодом или ссылкой на сайт-двойник; PDF-файлы с вирусом в домовых и школьных чатах («объявление управляющей компании»); SMS «смена пароля» → через время звонит «помощник» → код или «безопасный счёт»; «Visa/Mastercard возвращаются в РФ — подтвердите карту»; лжефорумы «помощи пострадавшим от мошенников»; микрозаймы на утёкшие паспортные данные. Совет адвоката: самозапрет на кредиты через госуслуги.
 
-#### Найдено, но ещё не разобрано (лимит расшифровок на сегодня исчерпан)
-- 60 Minutes, «Cyber scammers target parents, grandparents for digital theft» — [YouTube](https://youtu.be/U2r1MJk85Zo)
-- «Scammers Targeted a 100-Year-Old Woman for $10,000 — The Bank Teller Saw Everything» — [YouTube](https://youtu.be/hFc_H2WM6OU) (кассир остановил)
-- Scammer Payback, «77-Year-Old Woman takes $25,000 to Bitcoin ATM» — [YouTube](https://youtu.be/GsJigfdl8F8)
-- «Курьер мошенников приехал за 81 тысячей. Деньги ему вынес полицейский» — [YouTube](https://youtu.be/CUT7yGkXb88)
+#### Разобрано 03.12 → C16–C21
+- 60 Minutes, «Cyber scammers target parents, grandparents for digital theft» — [YouTube](https://youtu.be/U2r1MJk85Zo) → C16
+- «Scammers Targeted a 100-Year-Old Woman for $10,000 — The Bank Teller Saw Everything» — [YouTube](https://youtu.be/hFc_H2WM6OU) → C17
+- Scammer Payback, «77-Year-Old Woman takes $25,000 to Bitcoin ATM» — [YouTube](https://youtu.be/GsJigfdl8F8) → C18
+- «Курьер мошенников приехал за 81 тысячей. Деньги ему вынес полицейский» — [YouTube](https://youtu.be/CUT7yGkXb88) → C19
+- «Звонили со "службы безопасности Сбербанка"» — [YouTube](https://youtu.be/pyehHxouMjQ) → C20
+- CNN-News18, «Elderly IIT Graduate, Doctor Wife Duped of ₹14 Crore in Digital Arrest Scam» (Индия, хинди) — [YouTube](https://youtu.be/EwMdcOwI8vM) → C21
+
+#### Казахоязычные сюжеты: автоматически не расшифровываются
+У YouTube нет автосубтитров на казахском — расшифровка выходит пустой или на «турецком». Проверено на двух сюжетах «Кезекші бөлім» (24kz): [13 млн ₸](https://youtu.be/gf-leFwfGRc), [Қарағанды](https://youtu.be/nuzSxNPaN6E). Казахоязычные видео смотрит Сулейман сам (или ищем текстовые новости на казахском). Найдены, не разобраны:
+- КТК, «Алматылық зейнеткер алаяқтарға алданған» — [YouTube](https://youtu.be/0l8I0pXL3FU)
+- РИКА ТВ, «Алаяқ әйелге алданған зейнеткер 45 мың АҚШ долларынан қағылды» — [YouTube](https://youtu.be/HYIa8dEsa_Y)
+- 7 канал, «Алаяқтардан алданып, баспанасыз қалатын түрі бар» — [YouTube](https://youtu.be/GiGeJOhl-hg)
+
+#### Найдено, но ещё не разобрано
 - «Пенсионерка живёт в хостеле после того, как мошенники забрали квартиру» — [YouTube](https://youtu.be/BSaiV2uVJF8)
 - КÓПАНЦЕВ, «Как мошенники развели меня на 2,3 млн рублей» (интервью жертвы, 1 ч 14 мин) — [YouTube](https://youtu.be/yFEYquEwtXY)
 - «Пенсионеры и телефонные мошенники. Кто кого» — [YouTube](https://youtu.be/ucz7uxgOjzg)
-- «Звонили со "службы безопасности Сбербанка"» (запись разговора) — [YouTube](https://youtu.be/pyehHxouMjQ)
-
+- NDTV, «Alert SBI Staff Save Senior Citizen From 13-Lakh 'Digital Arrest' Scam» (Индия, остановил банк) — [YouTube](https://youtu.be/zuzSbFucXUs)
+- ANI, «Elderly Couple Duped of ₹14 Crore in 'Digital Arrest' Scam, Victim narrates ordeal» — [YouTube](https://youtu.be/UradxvVZXsE) (тот же случай, что C21 — только если нужны детали)
