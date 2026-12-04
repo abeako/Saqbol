@@ -7,7 +7,7 @@ app/
 ├── app/          — экраны (Expo Router)
 ├── src/
 │   ├── components/
-│   ├── features/   — calls, lessons, progress
+│   ├── features/   — sense, alerts, schemes, family (см. ADR 0005)
 │   ├── services/   — supabase, audio
 │   ├── i18n/       — kk, ru
 │   └── theme/      — крупные шрифты, цвета
