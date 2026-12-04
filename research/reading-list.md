@@ -71,7 +71,7 @@
 - KURSIV MEDIA: «Моя мать отдала им всё!..» Эпизод I — [YouTube](https://youtu.be/thtYJ2dgsV0) → C01
 - SREDA: «Потеряли деньги и жильё / Кто сливает наши данные мошенникам» — [YouTube](https://youtu.be/UO3HOX2h4Jc) → C02, C03, C08
 
-### Видео из других стран (02–03.12 → `cases/` C09–C21)
+### Видео из других стран (02–04.12 → `cases/` C09–C29)
 
 Исследование глобальное (проект идёт на международные конкурсы): случаи из любых стран идут в `cases/`, страна указана в шапке. В утверждения «про Казахстан» (топ-5 схем KZ, цифры KZ) идут только случаи из KZ.
 
@@ -95,9 +95,21 @@
 - РИКА ТВ, «Алаяқ әйелге алданған зейнеткер 45 мың АҚШ долларынан қағылды» — [YouTube](https://youtu.be/HYIa8dEsa_Y)
 - 7 канал, «Алаяқтардан алданып, баспанасыз қалатын түрі бар» — [YouTube](https://youtu.be/GiGeJOhl-hg)
 
+#### Разобрано 04.12 → C22–C29
+- NDTV, «Alert SBI Staff Save Senior Citizen From 13-Lakh 'Digital Arrest' Scam» (Индия) — [YouTube](https://youtu.be/zuzSbFucXUs) → C22
+- «Пенсионерка вынуждена жить в хостеле: квартиру отобрали мошенники» — [YouTube](https://youtu.be/BSaiV2uVJF8) → C23
+- Полиция Канагавы, «これがサギの電話だ！ オレオレ詐欺編» (Япония, реальная запись звонка) — [YouTube](https://youtu.be/c1484ZDzGpc) → C24
+- TNC Фукуока, «これが犯人の音声だ！» (Япония, робот-звонок + запись) — [YouTube](https://youtu.be/MJxfzymcaaQ) → C25
+- HTB Хоккайдо, «"ニセ警察官"の詐欺電話の音声公開» (Япония, «полицейская рация») — [YouTube](https://youtu.be/lARm-5tPSus) → C26
+- «Police Bodycam Footage Shows Elderly Woman Being Scammed Out of $40,000 in Bitcoin Scheme» (США) — [YouTube](https://youtu.be/lfHuSkQnBLk) → C27
+- «Bank Employee REFUSES to Let Elderly Woman Send Money to Scammer» (США) — [YouTube](https://youtu.be/PmsCCf6mG-0) → C28
+- КÓПАНЦЕВ, «Как меня обманули мошенники на 2,3 миллиона рублей» (Россия, интервью) — [YouTube](https://youtu.be/yFEYquEwtXY) → C29
+
+Японские сюжеты расшифровываются (автосубтитры), но с ошибками; цитаты переведены по смыслу.
+
 #### Найдено, но ещё не разобрано
-- «Пенсионерка живёт в хостеле после того, как мошенники забрали квартиру» — [YouTube](https://youtu.be/BSaiV2uVJF8)
-- КÓПАНЦЕВ, «Как мошенники развели меня на 2,3 млн рублей» (интервью жертвы, 1 ч 14 мин) — [YouTube](https://youtu.be/yFEYquEwtXY)
 - «Пенсионеры и телефонные мошенники. Кто кого» — [YouTube](https://youtu.be/ucz7uxgOjzg)
-- NDTV, «Alert SBI Staff Save Senior Citizen From 13-Lakh 'Digital Arrest' Scam» (Индия, остановил банк) — [YouTube](https://youtu.be/zuzSbFucXUs)
-- ANI, «Elderly Couple Duped of ₹14 Crore in 'Digital Arrest' Scam, Victim narrates ordeal» — [YouTube](https://youtu.be/UradxvVZXsE) (тот же случай, что C21 — только если нужны детали)
+- ANI, «Elderly Couple Duped of ₹14 Crore…» — [YouTube](https://youtu.be/UradxvVZXsE) (тот же случай, что C21 — только если нужны детали)
+- Полиция Фукуоки, «実録　犯人の声　ニセ電話詐欺（オレオレ詐欺）» (реальная запись) — [YouTube](https://youtu.be/PHjmPLzTPUo)
+- Полиция Сиги, «これは実際にあった詐欺電話です！（警察官騙り）» (реальная запись, «полицейский») — [YouTube](https://youtu.be/6dlIOu6ki2c)
+- MRT Миядзаки, бывший полицейский притворяется человеком с деменцией — мошенник срывается (запись) — [YouTube](https://youtu.be/xT4fO5VpLRc)
