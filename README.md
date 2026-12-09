@@ -32,7 +32,8 @@ Saqbol/
 │   ├── scenarios/   — сценарии мошеннических звонков (kk / ru)
 │   └── lessons/     — короткие уроки и подсказки
 ├── app/             — мобильное приложение (Expo / React Native)
-└── server/          — серверная часть для AI-звонка (Supabase Edge Functions)
+├── server/          — серверная часть (Supabase Edge Functions)
+└── hardware/        — своё устройство Sense: прошивка, схема, корпус (ADR 0007)
 ```
 
 Правила, куда что класть, — в [CLAUDE.md](CLAUDE.md). Новые папки верхнего уровня не добавляются без отдельного решения в `docs/decisions/`.
