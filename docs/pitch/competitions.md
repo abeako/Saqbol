@@ -2,7 +2,9 @@
 
 Таблица собрана заново 12.12.2026 и в тот же день отфильтрована по новому правилу: **в каждом конкурсе может участвовать напарник-школьник**. Конкурсы только для студентов или только для 18+ убраны.
 
-В базе **37 конкурсов**: 26 с дедлайнами с января по август 2027 (у 4 из них есть условие, которого пока нет) и 11 на осень 2027. Больше хороших конкурсов под все правила сразу не нашлось: проверено ~150, пустышки ради числа не добавляли. Причины отсева — в конце.
+В базе **38 конкурсов**: 27 с дедлайнами с января по август 2027 (у 4 из них есть условие, которого пока нет) и 11 на осень 2027. По месту: **19 в Казахстане и 19 международных** (онлайн или поездка за счёт организатора). Больше хороших конкурсов под все правила сразу не нашлось: проверено ~175, пустышки ради числа не добавляли. Причины отсева — в конце.
+
+**15.12:** искали ещё конкурсы с денежными призами, где участвует напарник (правило Айбек оставил). Проверено ~25 новых, подошёл один: Technovation (№ 38), где в 2027 появился смешанный трек. Конкурсы с деньгами только для 18+ (Allianz MoveNow, Entrepreneurship World Cup, Social Shifters, Founders Weekend) не берём.
 
 **14.12:** сверено с файлом Айбека (50 конкурсов). 12 уже были в базе, 2 новых подошли (TAU-InnoHub School, WAICY), остальные отсеяны с причиной. На 14.12 ни у одного конкурса в базе дедлайн не прошёл.
 
@@ -54,6 +56,7 @@
 - **≈ 1 мар – конец апр:** Samsung Solve for Tomorrow (🟩➕). **≈ начало апр:** DeepTech Bäige, iSAFE Hackathon. **≈ конец мар:** финалы alem.ai battle и Infomatrix-Asia.
 - **≈ 2 мар – 1 июл:** Create the Future (🟨).
 - **≈ весна:** GASA Scam Fighter Awards (🟨). **≈ май:** AlemPlus Hackathon в Астане (🟨 ⚠), TAU-InnoHub School (🟩, онлайн).
+- **11 мар:** регистрация в Technovation (🟩➕), **5 мая** — подача.
 - **≈ 21 апр – 21 июн:** «Тәуелсіздік ұрпақтары» (🟨).
 - **≈ апр – июнь:** USAII Global AI Hackathon (🟨). **≈ июнь – июль:** Intel AI Global Impact Festival.
 - **≈ июль:** Road to Battlefield (🟨, онлайн), заявка на Almaty Youth Forum (🟨).
@@ -96,6 +99,7 @@
 | 22 | **Intel AI Global Impact Festival** | 🟨 ⚠ (группы 13–17 и 18+) | ≈ июнь – середина июля | $2000 глобальный, $1000 страновой (2025) | ★★★ | средний | В 2026 победил канадский проект против мошенников. ⚠ Неясно, есть ли отбор в Казахстане и куда идёт смешанная команда |
 | 23 | **USAII Global AI Hackathon** | 🟨 (от 14 лет, команды 2–5) | ≈ апр – июнь ⚠ (в 2026 регистрация 26 апр – 6 июн, спринт 14–21 июн) | $2500 / $1500 / $500 в каждом треке | ★ | средний | Онлайн-хакатон: короткий отборочный тест, потом неделя на решение под трек. ⚠ 2027 не объявлен |
 | 24 | **IEEE SSCS Arduino Contest** | 🟨 (школьники и студенты, до 3 чел.) | ≈ 1 авг 2027 | в 2025: студенты $1000 / $500 / $250, школьники $500 / $250 / $125 | ★★ | выше среднего | Видео 3 мин с живым демо, любой язык. ESP32 программируется в Arduino IDE. Тема меняется каждый год (2026: личные и домашние гаджеты) ⚠ |
+| 38 | **Technovation**, смешанный трек (Mixed Track, новый в 2027) | 🟩➕ (команда до 5 человек до 18 лет; Айбек — ментор) | регистрация **11 мар 2027**, подача **5 мая 2027** | в женском треке стипендии $250–750 на человека; ⚠ призы смешанного трека объявят после мая | ★★★ | средний | Бесплатно, онлайн: мобильное приложение или ИИ-проект против реальной проблемы + питч и демо-видео. Приложение Saqbol подходит. Для команды напарника старшая группа 16–18. ⚠ Едут ли финалисты смешанного трека на саммит — не сказано |
 
 ### Глобальные: есть условие, которого пока нет
 | № | Конкурс | Условие | Дедлайн | Приз | Престиж |
@@ -166,7 +170,6 @@
 | UNITAR AI Social Impact Challenge | взнос $60 |
 | Age Innovation Prize | только для Швейцарии |
 | Tamyr Platform | от 21 года |
-| Technovation Girls | только для девушек |
 | National Antifraud Awards, Global Shapers Prize | только банки и полиция; только участники сети |
 | Genius Olympiad, CyberShield Hackathon, Youth Innovation Challenge (GEEP) | обязательная чужая тема |
 | World Series of Innovation (NFTE), YouthX, Allianz MoveNow | дедлайны в декабре 2026 |
@@ -231,6 +234,7 @@ astanahub.com/ru/event · digitalbusiness.kz · новости Минцифры 
 - **22.** https://www.intel.com/content/www/us/en/corporate/artificial-intelligence/impact-festival.html
 - **23.** https://borderless.so/ar/extracurricular-programs/usaii/global-ai-hackathon
 - **24.** https://sscs.ieee.org/education/sscs-arduino-contest/
+- **38.** https://technovationchallenge.org/program-overview/ , https://www.startupgrantsindia.com/technovation-challenge-2027
 - **25.** https://digitalbusiness.kz/2026-11-20/apple-pozvala-shkolnikov-iz-kazahstana-na-mezhdunarodniy-konkurs/
 - **26.** https://opportunitiesforyouth.org/2026/11/07/nominate-a-young-change-maker-for-the-diana-award/
 - **27.** https://solve.mit.edu/challenges/2027-global-health-challenge , https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge
